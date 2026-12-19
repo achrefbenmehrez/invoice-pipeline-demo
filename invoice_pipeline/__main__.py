@@ -1,6 +1,5 @@
 """Run the demo: python -m invoice_pipeline [files...]  (defaults to fixtures/, writes to out/)."""
 
-import shutil
 import sys
 from pathlib import Path
 
@@ -16,8 +15,9 @@ def main(argv: list[str]) -> int:
     files.append(files[0])  # re-upload the first file to show the duplicate guard
 
     out = ROOT / "out"
-    shutil.rmtree(out, ignore_errors=True)
-    out.mkdir()
+    out.mkdir(exist_ok=True)
+    for name in ("ledger.jsonl", "audit.jsonl"):  # reset only the demo's own files, never the whole folder
+        (out / name).unlink(missing_ok=True)
     ledger = FlakyLedger(out / "ledger.jsonl", failures=1)  # first post times out after writing
     audit = AuditLog(out / "audit.jsonl")
 
