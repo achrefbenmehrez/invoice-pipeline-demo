@@ -1,0 +1,12 @@
+{
+  "invoice_number": "BPS2026412",
+  "issue_date": "2026-11-06",
+  "currency": "EUR",
+  "supplier": {"id": "SUP-100", "name": "Bluefin Paper Supplies Ltd (fictional)"},
+  "lines": [
+    {"description": "A4 copy paper, box", "quantity": "10", "unit_price": "12.50", "tax_rate": "20", "amount": "125.00"},
+    {"description": "Desk organiser", "quantity": "2", "unit_price": "49.90", "tax_rate": "20", "amount": "99.80"}
+  ],
+  "tax_total": "44.96",
+  "total": "269.76"
+}

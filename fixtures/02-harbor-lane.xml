@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified UBL-like layout (element names follow UBL, namespaces omitted). -->
+<Invoice>
+  <ID>HLL-7781</ID>
+  <IssueDate>2026-11-05</IssueDate>
+  <DocumentCurrencyCode>EUR</DocumentCurrencyCode>
+  <AccountingSupplierParty>
+    <Party>
+      <PartyIdentification><ID>SUP-200</ID></PartyIdentification>
+      <PartyName><Name>Harbor Lane Logistics SARL (fictional)</Name></PartyName>
+    </Party>
+  </AccountingSupplierParty>
+  <InvoiceLine>
+    <InvoicedQuantity>1</InvoicedQuantity>
+    <LineExtensionAmount>850.00</LineExtensionAmount>
+    <Item><Name>Pallet freight, Tunis to Marseille</Name><ClassifiedTaxCategory><Percent>19</Percent></ClassifiedTaxCategory></Item>
+    <Price><PriceAmount>850.00</PriceAmount></Price>
+  </InvoiceLine>
+  <InvoiceLine>
+    <InvoicedQuantity>3</InvoicedQuantity>
+    <LineExtensionAmount>105.00</LineExtensionAmount>
+    <Item><Name>Customs paperwork</Name><ClassifiedTaxCategory><Percent>7</Percent></ClassifiedTaxCategory></Item>
+    <Price><PriceAmount>35.00</PriceAmount></Price>
+  </InvoiceLine>
+  <TaxTotal><TaxAmount>168.85</TaxAmount></TaxTotal>
+  <LegalMonetaryTotal><PayableAmount>1123.85</PayableAmount></LegalMonetaryTotal>
+</Invoice>

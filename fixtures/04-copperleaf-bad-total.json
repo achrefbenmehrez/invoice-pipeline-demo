@@ -1,0 +1,11 @@
+{
+  "invoice_number": "CLS-19",
+  "issue_date": "2026-11-07",
+  "currency": "EUR",
+  "supplier": {"id": "SUP-300", "name": "Copperleaf Studio (fictional)"},
+  "lines": [
+    {"description": "Illustration, half day", "quantity": "4", "unit_price": "75.00", "tax_rate": "20", "amount": "300.00"}
+  ],
+  "tax_total": "60.00",
+  "total": "350.00"
+}
